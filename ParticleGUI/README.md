@@ -1,6 +1,6 @@
 # ParticleGUI
 
-![Particle Simulation GUI](MEDIA/example.gif)
+![Particle Simulation GUI](media/example.gif)
 
 A Python interactive particle system viewer built with PySide6 and OpenGL (via the `ncca-ngl` package). It features a NumPy particle emitter integrated with a custom GUI for real-time adjustments of particle properties and a First Person Camera to navigate the 3D scene.
 
