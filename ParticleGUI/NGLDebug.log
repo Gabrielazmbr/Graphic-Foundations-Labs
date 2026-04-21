@@ -1,0 +1,4 @@
+18:30:32 - INFO - Registered uniform: MVP (type: mat4, location: 0)
+18:30:32 - INFO - Registered uniform: tex (type: sampler2D, location: 1)
+18:30:32 - INFO - FOUND UNIFORM BLOCKS 0
+18:30:32 - INFO - Shader program 'Pass' created
