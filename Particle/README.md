@@ -1,5 +1,7 @@
-Particle/README.md#L1-61
+
 # Particle Simulation
+
+![Particle Simulation inside Houdini](MEDIA/particle_example.gif)
 
 A simple Python-based particle system simulation that exports animation frames to Houdini geometry formats. 
 
